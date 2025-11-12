@@ -17,7 +17,6 @@
             overflow-x: hidden;
         }
 
-        /* Navigation - FIXED: Added proper height and scroll padding */
         nav {
             position: fixed;
             top: 0;
@@ -28,12 +27,11 @@
             z-index: 1000;
             box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
             transition: all 0.3s ease;
-            height: 150px; /* FIXED: Define explicit height */
+            height: 150px;
         }
 
-        /* FIXED: Add scroll padding to body to account for fixed navbar */
         html {
-            scroll-padding-top: 90px; /* FIXED: Offset for fixed navbar */
+            scroll-padding-top: 90px;
         }
 
         nav.scrolled {
@@ -46,7 +44,7 @@
             align-items: center;
             max-width: 1200px;
             margin: 0 auto;
-            min-height: 100px; /* FIXED: Make container use full nav height */
+            min-height: 100px;
         }
 
         .logo {
@@ -96,12 +94,10 @@
             width: 100%;
         }
 
-        /* FIXED: Ensure all sections have proper spacing from top */
         section {
-            scroll-margin-top: 80px; /* FIXED: Additional margin for smooth scrolling */
+            scroll-margin-top: 80px;
         }
 
-        /* Hero Section */
         .hero {
             min-height: 100vh;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -194,7 +190,6 @@
             to { transform: translateY(0); opacity: 1; }
         }
 
-        /* About Section */
         .about {
             padding: 5rem 5%;
             background: white;
@@ -220,7 +215,6 @@
             line-height: 1.8;
         }
 
-        /* Programs Section */
         .programs {
             padding: 5rem 5%;
             background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
@@ -284,7 +278,6 @@
             font-weight: bold;
         }
 
-        /* Pricing Section */
         .pricing {
             padding: 5rem 5%;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -375,7 +368,6 @@
             margin-right: 0.5rem;
         }
 
-        /* Schedule Section */
         .schedule {
             padding: 5rem 5%;
             background: #f8f9fa;
@@ -432,7 +424,6 @@
             opacity: 0.9;
         }
 
-        /* Registration Section */
         .registration {
             padding: 5rem 5%;
             background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
@@ -532,8 +523,7 @@
             content: "🎯 ";
             margin-right: 0.5rem;
         }
-        
-        /* Features Section */
+
         .features {
             padding: 5rem 5%;
             background: #f8f9fa;
@@ -605,7 +595,6 @@
             color: #2c3e50;
         }
 
-        /* Vision Section */
         .vision {
             padding: 5rem 5%;
             background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
@@ -673,7 +662,6 @@
             50% { background-position: 100% 50%; }
         }
 
-        /* Roadmap Section */
         .roadmap {
             padding: 5rem 5%;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -825,7 +813,6 @@
             box-shadow: 0 0 0 4px #ff6b6b;
         }
 
-        /* Gallery Section - Updated with larger images */
         .gallery-section {
             padding: 5rem 5%;
             background: linear-gradient(45deg, #667eea, #764ba2);
@@ -858,7 +845,7 @@
 
         .gallery-image {
             width: 100%;
-            height: 640px; /* Updated to 1080px x 1920px portrait ratio */
+            height: 640px;
             object-fit: cover;
             border-radius: 15px;
             margin-bottom: 1rem;
@@ -880,7 +867,6 @@
             font-size: 1rem;
         }
 
-        /* FAQ Section */
         .faq {
             padding: 5rem 5%;
             background: white;
@@ -937,11 +923,9 @@
             color: #555;
             line-height: 1.6;
         }
-
-        /* Placeholder for missing images - Updated with larger size */
         .image-placeholder {
             width: 100%;
-            height: 640px; /* Updated to match portrait ratio */
+            height: 640px;
             background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
             border-radius: 15px;
             display: flex;
@@ -965,7 +949,6 @@
             opacity: 0.7;
         }
 
-        /* Location Section */
         .location {
             padding: 5rem 5%;
             background: #f8f9fa;
@@ -1026,7 +1009,6 @@
             flex-direction: column;
         }
 
-        /* Testimonials Section */
         .testimonials {
             padding: 5rem 5%;
             background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
@@ -1081,7 +1063,6 @@
             color: #091413;
         }
 
-        /* Partnership Section - Updated with image placeholders */
         .partnership {
             padding: 5rem 5%;
             background: #2c3e50;
@@ -1161,7 +1142,6 @@
             opacity: 0.7;
         }
 
-        /* Contact Section - FIXED: Made Instagram clickable */
         .contact {
             padding: 5rem 5%;
             background: #1a252f;
@@ -1188,8 +1168,8 @@
             padding: 2rem;
             border: 2px solid rgba(255, 255, 255, 0.2);
             transition: all 0.3s ease;
-            text-decoration: none; /* FIXED: Remove underline for link items */
-            color: inherit; /* FIXED: Inherit color for link items */
+            text-decoration: none;
+            color: inherit;
         }
 
         .contact-item:hover {
@@ -1197,7 +1177,6 @@
             background: rgba(255, 255, 255, 0.15);
         }
 
-        /* FIXED: Special styling for clickable contact items */
         .contact-item.clickable {
             cursor: pointer;
         }
@@ -1212,7 +1191,6 @@
             margin-bottom: 1rem;
         }
 
-        /* FIXED: Instagram link styling */
         .instagram-link {
             color: white;
             text-decoration: none;
@@ -1224,17 +1202,14 @@
             text-decoration: underline;
         }
 
-        /* Footer */
         footer {
             background: #0d1117;
             color: white;
             text-align: center;
             padding: 2rem;
         }
-
-        /* Mobile Responsive - COMPREHENSIVE FIXES */
         @media (max-width: 768px) {
-            /* Navigation - Mobile First */
+
             nav {
                 padding: 0.5rem 3%;
                 min-height: auto;
@@ -1274,7 +1249,6 @@
                 scroll-margin-top: 140px;
             }
 
-            /* Hero Section - Mobile */
             .hero {
                 padding: 1rem;
                 min-height: calc(100vh - 60px);
@@ -1309,7 +1283,6 @@
                 font-size: 0.9rem;
             }
 
-            /* Section Titles - Mobile */
             .section-title {
                 font-size: 1.8rem;
                 margin-bottom: 1.5rem;
@@ -1317,7 +1290,6 @@
                 padding: 0 1rem;
             }
 
-            /* About Section - Mobile */
             .about {
                 padding: 3rem 4%;
             }
@@ -1332,7 +1304,6 @@
                 margin-bottom: 1.2rem;
             }
 
-            /* Programs Section - Mobile */
             .programs {
                 padding: 3rem 4%;
             }
@@ -1364,7 +1335,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Pricing Section - Mobile */
             .pricing {
                 padding: 3rem 4%;
             }
@@ -1396,7 +1366,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Schedule Section - Mobile */
             .schedule {
                 padding: 3rem 4%;
             }
@@ -1429,7 +1398,6 @@
                 font-size: 0.8rem;
             }
 
-            /* Registration Section - Mobile */
             .registration {
                 padding: 3rem 4%;
             }
@@ -1452,7 +1420,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Features Section - Mobile */
             .features {
                 padding: 3rem 4%;
             }
@@ -1479,7 +1446,6 @@
                 text-align: left;
             }
 
-            /* Vision Section - Mobile */
             .vision {
                 padding: 3rem 4%;
             }
@@ -1506,7 +1472,6 @@
                 text-align: left;
             }
 
-            /* Roadmap Section - Mobile */
             .roadmap {
                 padding: 3rem 4%;
             }
@@ -1532,7 +1497,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Timeline Section - Mobile */
             .achievements {
                 padding: 3rem 4%;
             }
@@ -1563,7 +1527,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Gallery Section - Mobile */
             .gallery-section {
                 padding: 3rem 4%;
             }
@@ -1590,7 +1553,6 @@
                 text-align: left;
             }
 
-            /* FAQ Section - Mobile */
             .faq {
                 padding: 3rem 4%;
             }
@@ -1604,7 +1566,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Location Section - Mobile */
             .location {
                 padding: 3rem 4%;
             }
@@ -1632,7 +1593,6 @@
                 font-size: 1.5rem;
             }
 
-            /* Testimonials Section - Mobile */
             .testimonials {
                 padding: 3rem 4%;
             }
@@ -1661,7 +1621,6 @@
                 font-size: 0.85rem;
             }
 
-            /* Partnership Section - Mobile */
             .partnership {
                 padding: 3rem 4%;
             }
@@ -1686,9 +1645,7 @@
             .partnership-card p {
                 font-size: 0.85rem;
                 text-align: left;
-            }
 
-            /* Contact Section - Mobile */
             .contact {
                 padding: 3rem 4%;
             }
@@ -1722,7 +1679,6 @@
                 font-size: 0.8rem;
             }
 
-            /* Footer - Mobile */
             footer {
                 padding: 1.5rem;
             }
@@ -1733,7 +1689,6 @@
             }
         }
 
-        /* Extra Small Mobile Devices */
         @media (max-width: 480px) {
             .nav-links a {
                 font-size: 0.65rem;
@@ -1767,7 +1722,6 @@
             }
         }
 
-        /* Landscape Mobile Orientation */
         @media (max-width: 768px) and (orientation: landscape) {
             .hero {
                 min-height: 120vh;
@@ -1796,7 +1750,6 @@
             }
         }
 
-        /* Scroll Animations */
         .fade-in {
             opacity: 0;
             transform: translateY(30px);
@@ -1808,26 +1761,25 @@
             transform: translateY(0);
         }
 
-        /* Performance optimizations for mobile */
         @media (max-width: 768px) {
             .hero::before {
-                animation: none; /* Disable pattern animation on mobile for performance */
+                animation: none;
             }
 
             .feature-icon {
-                animation: none; /* Disable bounce animation on mobile */
+                animation: none;
             }
 
             .vision-letter {
-                animation: none; /* Disable text animation on mobile */
+                animation: none;
             }
 
             .partnership .section-title {
-                animation: none; /* Disable color shift on mobile */
+                animation: none;
             }
 
             .vision .section-title {
-                animation: none; /* Disable color shift on mobile */
+                animation: none;
             }
         }
     </style>
@@ -2487,7 +2439,6 @@
                     <h3>Location</h3>
                     <p>Surabaya, East Java, Indonesia</p>
                 </div>
-                <!-- FIXED: Made Instagram clickable -->
                
  <a href="https://www.instagram.com/aliothacacademy.id?igsh=a29qdWlnNGRqZWto" target="_blank" class="contact-item clickable fade-in">                    <div class="contact-icon">📷</div>
                     <h3>Instagram</h3>
@@ -2503,7 +2454,6 @@
     </footer>
 
     <script>
-        // FIXED: Enhanced smooth scrolling with proper offset
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -2520,7 +2470,6 @@
             });
         });
 
-        // Navbar scroll effect
         window.addEventListener('scroll', () => {
             const navbar = document.getElementById('navbar');
             if (window.scrollY > 100) {
@@ -2530,7 +2479,6 @@
             }
         });
 
-        // Fade in animations
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
@@ -2548,7 +2496,6 @@
             observer.observe(el);
         });
 
-        // FAQ Toggle functionality
         function toggleFAQ(element) {
             const answer = element.nextElementSibling;
             const toggle = element.querySelector('.faq-toggle');
@@ -2558,7 +2505,6 @@
                 toggle.textContent = '+';
                 toggle.style.transform = 'rotate(0deg)';
             } else {
-                // Close other open FAQs
                 document.querySelectorAll('.faq-answer.active').forEach(item => {
                     item.classList.remove('active');
                 });
@@ -2566,15 +2512,13 @@
                     item.textContent = '+';
                     item.style.transform = 'rotate(0deg)';
                 });
-                
-                // Open clicked FAQ
+
                 answer.classList.add('active');
                 toggle.textContent = '−';
                 toggle.style.transform = 'rotate(180deg)';
             }
         }
 
-        // Registration form handler
         function handleRegistration(event) {
             event.preventDefault();
             
@@ -2589,15 +2533,12 @@
                 experience: formData.get('experience'),
                 goals: formData.get('goals')
             };
-            
-            // Show success message
+
             alert(`Thank you ${data.firstName}! Your registration for ${data.program} has been received. We'll contact you within 24 hours to confirm your enrollment and schedule.`);
-            
-            // Reset form
+
             event.target.reset();
         }
 
-        // Interactive smart cards
         document.querySelectorAll('.smart-card').forEach(card => {
             card.addEventListener('click', function() {
                 this.style.transform = 'translateY(-10px) scale(1.05)';
@@ -2607,7 +2548,6 @@
             });
         });
 
-        // Feature cards hover enhancement
         document.querySelectorAll('.feature-card').forEach(card => {
             card.addEventListener('mouseenter', function() {
                 const icon = this.querySelector('.feature-icon');
@@ -2620,7 +2560,6 @@
             });
         });
 
-        // Program cards interactive effects
         document.querySelectorAll('.program-card').forEach(card => {
             card.addEventListener('mouseenter', function() {
                 const icon = this.querySelector('.program-icon');
@@ -2634,7 +2573,6 @@
             });
         });
 
-        // Roadmap cards interactive effects
         document.querySelectorAll('.roadmap-card').forEach(card => {
             card.addEventListener('mouseenter', function() {
                 const year = this.querySelector('.roadmap-year');
@@ -2648,7 +2586,6 @@
             });
         });
 
-        // Contact items hover effects
         document.querySelectorAll('.contact-item').forEach(item => {
             item.addEventListener('mouseenter', function() {
                 const icon = this.querySelector('.contact-icon');
@@ -2662,7 +2599,6 @@
             });
         });
 
-        // Partnership cards hover effects
         document.querySelectorAll('.partnership-card').forEach(card => {
             card.addEventListener('mouseenter', function() {
                 const img = this.querySelector('.partnership-image');
@@ -2691,7 +2627,6 @@
             });
         });
 
-        // Testimonial cards hover effects
         document.querySelectorAll('.testimonial-card').forEach(card => {
             card.addEventListener('mouseenter', function() {
                 const avatar = this.querySelector('.testimonial-avatar');
